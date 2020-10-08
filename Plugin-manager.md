@@ -1,3 +1,5 @@
+## Load, unload, and manage plugins on a per-server basis
+
 ### plugins [load | unload | enable | disable]:
     Aliases = pl, cogs
     Invoke without arguments to display currently loaded plugins
