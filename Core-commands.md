@@ -11,13 +11,14 @@
     Botmaster required
     Set the bot's "Playing" status to Message
 
-### blocklist <User> [blocklist=True]:
-    Aliases = bl, block
+### block <User> [blocklist=True]:
+    Aliases = bl
     Botmaster required
     Add or remove User to/from the bot's blocklist
     Invoking with blocklist equal to false will remove User from blocklist, all true values will add User to the blocklist
 
 ### logs [edits | deletes | channel]:
+    Aliases = log
     MUST HAVE DISCORD ADMINISTRATOR PERMISSION
     Invoke without arguments to display current server's settings
 
@@ -34,9 +35,15 @@
         Set logging message deletes to the logs channel to Enabled
 
 ### ghosts [enabled=True]:
+    Aliases = ghost, pings
     MUST HAVE DISCORD ADMINISTRATOR PERMISSION
     Set reporting of ghost pings (A message containing the mention of a user was deleted) on your server.
 
 ### whois [Member]:
+    Aliases = who, identify
     Displays basic information about a member, including their join date, roles, and avatar.
     Invoke without arguments to display information about yourself.
+
+### prefix
+    Display the bot's command prefix.
+    Only useful when MentionCommands is enabled.
