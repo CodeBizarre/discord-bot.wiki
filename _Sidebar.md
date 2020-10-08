@@ -3,6 +3,7 @@
   * [Style and standards](https://github.com/CodeBizarre/discord-bot/wiki/Style-and-standards)
   * Building executables
 * Bot
+  * [Installation Instructions](https://github.com/CodeBizarre/discord-bot/wiki/Installation-instructions)
   * [Core commands](https://github.com/CodeBizarre/discord-bot/wiki/Core-commands)
   * [Plugin Manager](https://github.com/CodeBizarre/discord-bot/wiki/Plugin-manager)
 * Plugins
