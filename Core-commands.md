@@ -1,3 +1,5 @@
+## Core bot functionality
+
 ### shutdown: Turn the bot off
     Botmaster required
 
