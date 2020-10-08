@@ -1,6 +1,6 @@
 * Dev (Coming soon)
   * What, when, where, and most importantly, why?
-  * Style/Standards and editor setup
+  * [Style and standards](https://github.com/CodeBizarre/discord-bot/wiki/Style-and-standards)
   * Building executables
 * Bot
   * [Core commands](https://github.com/CodeBizarre/discord-bot/wiki/Core-commands)
