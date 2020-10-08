@@ -1,5 +1,5 @@
 * Dev (Coming soon)
-  * What, when, where, and most importantly, why?
+  * [What. when, where, and most importantly, why?](https://github.com/CodeBizarre/discord-bot/wiki/What,-when,-where,-and-most-importantly,-why%3F)
   * [Style and standards](https://github.com/CodeBizarre/discord-bot/wiki/Style-and-standards)
   * [Building executables](https://github.com/CodeBizarre/discord-bot/wiki/Building-executables)
 * Bot
