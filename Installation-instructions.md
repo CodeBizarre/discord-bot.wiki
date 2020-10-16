@@ -1,3 +1,6 @@
+# WARNING!
+This bot **REQUIRES** the Members privileged intent, if you are not sure how to ensure this is enabled, please check [here](https://discordpy.readthedocs.io/en/latest/intents.html#privileged-intents).
+
 # Executable installs
 ### This process should be approximately the same on each major platform.
 ***
